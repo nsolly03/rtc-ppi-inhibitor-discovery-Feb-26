@@ -1,0 +1,19 @@
+name: rtc-discovery
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - biopython
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - jupyter
+  - requests
+  - tqdm
+  - mafft
+  - pip:
+    - py3Dmol
