@@ -1,0 +1,4 @@
+residue_id,chain,resnum,resname,plddt,num_contacts,contact_types,hotspot_score,priority
+SERA1,A,1,SER,82.99,2,"['polar', 'polar']",0.36098,1
+LYSB430,B,430,LYS,92.57,1,['polar'],0.33264000000000005,2
+GLUB431,B,431,GLU,91.01,1,['polar'],0.32952000000000004,3

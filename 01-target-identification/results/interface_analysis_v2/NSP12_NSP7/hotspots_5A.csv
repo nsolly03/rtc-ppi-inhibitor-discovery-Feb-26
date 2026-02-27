@@ -1,0 +1,4 @@
+chain,resseq,resname,property,hotspot_score,plddt
+B,430,LYS,CHARGED_POS,3.0,92.57
+B,431,GLU,CHARGED_NEG,3.0,91.01
+A,1,SER,POLAR,1.5,82.99

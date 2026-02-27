@@ -1,0 +1,6 @@
+target,function,priority,ptm,iptm,plddt,ranking_score,fraction_disordered,quality
+NSP8-NSP7,Heterodimer,Medium,0.74,0.87,0,0.91,0.13,Excellent
+NSP10-NSP14,Exonuclease cofactor,High,0.88,0.89,0,0.91,0.04,Excellent
+NSP7-NSP12,RdRp cofactor,High,0.91,0.81,0,0.84,0.01,Excellent
+NSP9-NSP12,RNA binding,High,0.9,0.77,0,0.79,0.0,Excellent
+NSP12-NSP13,Replication-helicase,Medium,0.62,0.19,0,0.27,0.0,Poor

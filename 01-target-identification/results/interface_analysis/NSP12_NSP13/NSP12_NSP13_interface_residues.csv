@@ -1,0 +1,4 @@
+residue_id,chain,resnum,resname,x,y,z,plddt
+GLNA292,A,292,GLN,-7.904,2.583,-11.708,85.62
+THRA293,A,293,THR,-7.565,-1.047,-10.552,87.84
+GLYB251,B,251,GLY,-5.405,-0.182,-14.844,79.59

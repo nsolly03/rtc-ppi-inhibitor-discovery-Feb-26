@@ -1,0 +1,21 @@
+{
+  "center_x": 0.0,
+  "center_y": 0.0,
+  "center_z": 0.0,
+  "size_x": 20.0,
+  "size_y": 20.0,
+  "size_z": 20.0,
+  "hotspot_residues": [
+    "THRB21",
+    "GLYA94",
+    "ILEB201",
+    "ALAA20",
+    "VALA7",
+    "VALB4",
+    "SERA72",
+    "LYSB9",
+    "CYSB11",
+    "GLYA69"
+  ],
+  "confidence": "high"
+}

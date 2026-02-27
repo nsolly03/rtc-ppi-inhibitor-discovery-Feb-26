@@ -1,0 +1,4 @@
+residue_id,chain,resnum,resname,plddt,num_contacts,contact_types,hotspot_score,priority
+ASNB2,B,2,ASN,81.96,2,"['polar', 'polar']",0.35892,1
+ILEA37,A,37,ILE,92.95,1,['polar'],0.33340000000000003,2
+TYRA38,A,38,TYR,91.78,1,['polar'],0.33106,3

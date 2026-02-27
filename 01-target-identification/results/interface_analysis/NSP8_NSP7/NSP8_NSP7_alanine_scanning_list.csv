@@ -1,0 +1,3 @@
+residue_id,mutation,wild_type,position,chain,predicted_ddG,priority
+SERB54,SER54A,SER,54,B,1.7208,1
+ILEA120,ILE120A,ILE,120,A,1.7011,2

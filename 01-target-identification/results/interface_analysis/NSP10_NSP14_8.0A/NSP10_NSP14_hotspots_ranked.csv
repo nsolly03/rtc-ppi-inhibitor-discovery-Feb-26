@@ -1,0 +1,99 @@
+residue_id,chain,resnum,resname,plddt,num_contacts,contact_types,hotspot_score,priority
+THRA5,A,5,THR,95.94,11,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.77938,1
+ALAA4,A,4,ALA,95.79,9,"['hydrophobic', 'polar', 'polar', 'hydrophobic', 'hydrophobic', 'polar', 'polar', 'hydrophobic', 'polar']",0.76908,2
+VALA42,A,42,VAL,97.05,8,"['hydrophobic', 'hydrophobic', 'hydrophobic', 'polar', 'polar', 'hydrophobic', 'hydrophobic', 'polar']",0.7365999999999999,3
+THRB21,B,21,THR,96.91,9,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.72132,4
+GLUA6,A,6,GLU,97.01,8,"['polar', 'polar', 'polar', 'polar', 'polar', 'salt_bridge', 'polar', 'polar']",0.7115199999999999,5
+PROB24,B,24,PRO,97.03,8,"['polar', 'polar', 'hydrophobic', 'hydrophobic', 'polar', 'polar', 'polar', 'polar']",0.69906,6
+THRB25,B,25,THR,96.88,8,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.6737599999999999,7
+GLNB22,B,22,GLN,96.7,7,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.6258999999999999,8
+GLYA2,A,2,GLY,90.4,7,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.6133,9
+SERA72,A,72,SER,97.49,6,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.57998,10
+HISB26,B,26,HIS,96.62,6,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.5782400000000001,11
+THRB5,B,5,THR,95.65,6,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.5763000000000001,12
+ASNB130,B,130,ASN,95.37,6,"['polar', 'polar', 'polar', 'polar', 'polar', 'polar']",0.5757400000000001,13
+LYSB9,B,9,LYS,97.1,5,"['polar', 'polar', 'polar', 'polar', 'salt_bridge']",0.5692,14
+VALB4,B,4,VAL,94.84,5,"['hydrophobic', 'polar', 'polar', 'hydrophobic', 'hydrophobic']",0.5646800000000001,15
+HISA80,A,80,HIS,97.8,4,"['polar', 'aromatic', 'salt_bridge', 'polar']",0.5606,16
+ALAA71,A,71,ALA,97.49,5,"['polar', 'polar', 'hydrophobic', 'hydrophobic', 'polar']",0.5574800000000001,17
+THRA12,A,12,THR,97.21,5,"['polar', 'polar', 'polar', 'polar', 'polar']",0.5319200000000001,18
+GLYA94,A,94,GLY,95.89,5,"['polar', 'polar', 'polar', 'polar', 'polar']",0.5292800000000001,19
+LEUB38,B,38,LEU,95.43,4,"['hydrophobic', 'polar', 'hydrophobic', 'hydrophobic']",0.51836,20
+PHEA19,A,19,PHE,97.96,4,"['polar', 'hydrophobic', 'polar', 'hydrophobic']",0.51092,21
+ALAB23,B,23,ALA,97.03,4,"['hydrophobic', 'polar', 'hydrophobic', 'polar']",0.5090600000000001,22
+META44,A,44,MET,96.81,4,"['hydrophobic', 'polar', 'hydrophobic', 'polar']",0.5086200000000001,23
+LEUA45,A,45,LEU,95.09,4,"['hydrophobic', 'polar', 'hydrophobic', 'polar']",0.5051800000000001,24
+LEUB7,B,7,LEU,96.86,4,"['hydrophobic', 'polar', 'polar', 'polar']",0.49622,25
+LEUB27,B,27,LEU,95.79,4,"['hydrophobic', 'polar', 'polar', 'polar']",0.4940800000000001,26
+GLYB202,B,202,GLY,97.89,4,"['polar', 'polar', 'polar', 'polar']",0.4857800000000001,27
+SERA11,A,11,SER,97.13,4,"['polar', 'polar', 'polar', 'polar']",0.48426,28
+ASPB10,B,10,ASP,97.08,4,"['polar', 'polar', 'polar', 'polar']",0.48416000000000003,29
+GLYA69,A,69,GLY,97.07,4,"['polar', 'polar', 'polar', 'polar']",0.48414,30
+LYSA93,A,93,LYS,96.51,4,"['polar', 'polar', 'polar', 'polar']",0.4830200000000001,31
+THRB131,B,131,THR,96.45,4,"['polar', 'polar', 'polar', 'polar']",0.4829000000000001,32
+CYSB39,B,39,CYS,96.44,4,"['polar', 'polar', 'polar', 'polar']",0.4828800000000001,33
+ASNB129,B,129,ASN,95.89,4,"['polar', 'polar', 'polar', 'polar']",0.4817800000000001,34
+ASPB41,B,41,ASP,95.63,4,"['polar', 'polar', 'polar', 'polar']",0.48126,35
+ASNA3,A,3,ASN,95.14,4,"['polar', 'polar', 'polar', 'polar']",0.48028000000000004,36
+ILEB201,B,201,ILE,98.09,3,"['hydrophobic', 'hydrophobic', 'hydrophobic']",0.47618000000000005,37
+TYRB64,B,64,TYR,96.56,3,"['polar', 'polar', 'aromatic']",0.4731200000000001,38
+VALB40,B,40,VAL,96.19,3,"['hydrophobic', 'hydrophobic', 'polar']",0.45988000000000007,39
+ALAA20,A,20,ALA,97.7,3,"['polar', 'hydrophobic', 'polar']",0.4504,40
+VALA21,A,21,VAL,97.59,3,"['polar', 'hydrophobic', 'polar']",0.45018,41
+PHEB8,B,8,PHE,97.4,3,"['hydrophobic', 'polar', 'polar']",0.4498000000000001,42
+METB62,B,62,MET,96.38,3,"['polar', 'polar', 'hydrophobic']",0.44776000000000005,43
+VALA7,A,7,VAL,96.33,3,"['polar', 'hydrophobic', 'polar']",0.44766000000000006,44
+PROA8,A,8,PRO,96.12,3,"['polar', 'hydrophobic', 'polar']",0.4472400000000001,45
+PHEA16,A,16,PHE,97.78,2,"['hydrophobic', 'aromatic']",0.44056000000000006,46
+LYSB200,B,200,LYS,98.3,3,"['polar', 'polar', 'polar']",0.43910000000000005,47
+SERA15,A,15,SER,97.87,3,"['polar', 'polar', 'polar']",0.4382400000000001,48
+TYRA30,A,30,TYR,97.71,3,"['polar', 'polar', 'polar']",0.43792,49
+CYSA77,A,77,CYS,97.63,3,"['polar', 'polar', 'polar']",0.43776000000000004,50
+PHEB60,B,60,PHE,97.53,3,"['polar', 'polar', 'polar']",0.43756000000000006,51
+CYSB11,B,11,CYS,97.09,3,"['polar', 'polar', 'polar']",0.43668000000000007,52
+LYSB61,B,61,LYS,96.91,3,"['polar', 'polar', 'polar']",0.43632000000000004,53
+LYSA43,A,43,LYS,96.87,3,"['polar', 'polar', 'polar']",0.43624000000000007,54
+VALB66,B,66,VAL,96.83,3,"['polar', 'polar', 'polar']",0.43616,55
+CYSA41,A,41,CYS,96.64,3,"['polar', 'polar', 'polar']",0.43578000000000006,56
+SERA33,A,33,SER,96.36,3,"['polar', 'polar', 'polar']",0.43522000000000005,57
+SERB28,B,28,SER,96.09,3,"['polar', 'polar', 'polar']",0.43468000000000007,58
+ASNB67,B,67,ASN,95.58,3,"['polar', 'polar', 'polar']",0.43366000000000005,59
+ASNA40,A,40,ASN,94.68,3,"['polar', 'polar', 'polar']",0.43186,60
+ALAA1,A,1,ALA,85.57,3,"['polar', 'hydrophobic', 'polar']",0.42613999999999996,61
+PROB20,B,20,PRO,97.11,2,"['hydrophobic', 'polar']",0.40171999999999997,62
+VALB101,B,101,VAL,96.28,2,"['hydrophobic', 'polar']",0.40005999999999997,63
+LYSB196,B,196,LYS,98.25,2,"['polar', 'polar']",0.39150000000000007,64
+ASPA29,A,29,ASP,97.77,2,"['polar', 'polar']",0.3905400000000001,65
+ARGA78,A,78,ARG,97.64,2,"['polar', 'polar']",0.39028000000000007,66
+GLYA70,A,70,GLY,97.07,2,"['polar', 'polar']",0.38914000000000004,67
+GLNB65,B,65,GLN,96.97,2,"['polar', 'polar']",0.38894000000000006,68
+LYSA95,A,95,LYS,96.77,2,"['polar', 'polar']",0.3885400000000001,69
+ASPA82,A,82,ASP,96.66,2,"['polar', 'polar']",0.3883200000000001,70
+PROB128,B,128,PRO,96.39,2,"['polar', 'polar']",0.38778,71
+GLYB6,B,6,GLY,95.48,2,"['polar', 'polar']",0.3859600000000001,72
+CYSA90,A,90,CYS,95.3,2,"['polar', 'polar']",0.38560000000000005,73
+GLYB102,B,102,GLY,95.22,2,"['polar', 'polar']",0.38544,74
+PHEA89,A,89,PHE,93.51,2,"['polar', 'polar']",0.38202,75
+TYRB124,B,124,TYR,97.81,1,['aromatic'],0.38062000000000007,76
+ASPB126,B,126,ASP,97.3,1,['salt_bridge'],0.37960000000000005,77
+ASNB3,B,3,ASN,89.07,2,"['polar', 'polar']",0.37314,78
+VALB199,B,199,VAL,98.36,1,['hydrophobic'],0.35672000000000004,79
+VALB29,B,29,VAL,96.72,1,['hydrophobic'],0.35344,80
+ALAA26,A,26,ALA,97.82,1,['polar'],0.34314,81
+ALAA18,A,18,ALA,97.81,1,['polar'],0.34312000000000004,82
+VALA13,A,13,VAL,97.65,1,['polar'],0.34280000000000005,83
+ILEB55,B,55,ILE,97.64,1,['polar'],0.34278000000000003,84
+PHEA68,A,68,PHE,97.35,1,['polar'],0.3422,85
+ILEA81,A,81,ILE,97.25,1,['polar'],0.342,86
+CYSA73,A,73,CYS,97.24,1,['polar'],0.34198,87
+ASPA22,A,22,ASP,97.23,1,['polar'],0.34196000000000004,88
+TYRA96,A,96,TYR,97.2,1,['polar'],0.34190000000000004,89
+HISA83,A,83,HIS,96.79,1,['polar'],0.34108000000000005,90
+SERB12,B,12,SER,96.34,1,['polar'],0.34018000000000004,91
+PROA59,A,59,PRO,96.23,1,['polar'],0.33996000000000004,92
+ASNB63,B,63,ASN,95.41,1,['polar'],0.33832,93
+THRA58,A,58,THR,95.38,1,['polar'],0.33826,94
+LYSB13,B,13,LYS,95.11,1,['polar'],0.33772,95
+LYSB47,B,47,LYS,94.09,1,['polar'],0.33568000000000003,96
+CYSA46,A,46,CYS,91.89,1,['polar'],0.33128,97
+GLYA88,A,88,GLY,89.49,1,['polar'],0.32648,98

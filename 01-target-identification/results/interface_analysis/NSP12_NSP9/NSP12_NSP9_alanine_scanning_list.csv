@@ -1,0 +1,4 @@
+residue_id,mutation,wild_type,position,chain,predicted_ddG,priority
+ASNB2,ASN2A,ASN,2,B,1.7946,1
+ILEA37,ILE37A,ILE,37,A,1.6670000000000003,2
+TYRA38,TYR38A,TYR,38,A,1.6553,3

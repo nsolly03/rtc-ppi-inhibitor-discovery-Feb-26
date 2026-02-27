@@ -1,0 +1,4 @@
+residue_id,chain,resnum,resname,x,y,z,plddt
+SERA1,A,1,SER,23.644,-8.298,-29.066,82.99
+LYSB430,B,430,LYS,24.893,-4.016,-30.183,92.57
+GLUB431,B,431,GLU,26.912,-5.382,-27.284,91.01

@@ -1,0 +1,6 @@
+target,interface_residues_chain_a,interface_residues_chain_b,total_interface_residues,interface_plddt,interface_area_estimate,sample_residues_a,sample_residues_b
+NSP8_NSP7,1,1,2,0,100,['ILE120'],['SER54']
+NSP10_NSP14,10,9,19,0,1000,"['ALA1', 'GLY2', 'ALA4', 'VAL7', 'ALA20']","['GLY102', 'CYS11', 'LYS9', 'VAL4', 'ILE201']"
+NSP12_NSP7,1,1,2,0,100,['SER1'],['LYS430']
+NSP12_NSP9,2,1,3,0,200,"['ILE37', 'TYR38']","['ASN2', 'ASN2']"
+NSP12_NSP13,2,1,3,0,200,"['GLN292', 'THR293']","['GLY251', 'GLY251']"

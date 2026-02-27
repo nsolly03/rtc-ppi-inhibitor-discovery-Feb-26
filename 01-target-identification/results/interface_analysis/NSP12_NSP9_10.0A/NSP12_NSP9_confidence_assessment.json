@@ -1,0 +1,8 @@
+{
+  "avg_interface_plddt": 87.118625,
+  "min_interface_plddt": 59.59,
+  "max_interface_plddt": 96.25,
+  "confidence_level": "High",
+  "iptm": 0.77,
+  "ptm": 0.9
+}

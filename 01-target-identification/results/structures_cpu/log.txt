@@ -1,0 +1,6 @@
+2026-02-24 00:48:05,406 Running colabfold 1.5.5 (905fdfddf3acb97a86c97e34ccee06882139cc25)
+2026-02-24 00:48:09,202 Running on GPU
+2026-02-24 00:48:09,297 Found 5 citations for tools or databases
+2026-02-24 00:48:09,297 Query 1/1: NSP8_NSP7_NSP8-NSP7_heterodimer (length 281)
+2026-02-24 00:48:14,730 Setting max_seq=128, max_extra_seq=256
+2026-02-24 11:58:34,808 alphafold2_multimer_v3_model_1_seed_000 recycle=0 pLDDT=61.1 pTM=0.413 ipTM=0.376

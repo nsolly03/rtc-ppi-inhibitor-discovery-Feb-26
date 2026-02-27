@@ -1,0 +1,6 @@
+chain,resseq,wild_type,mutant,mutation_type,impact_score,resistance_risk,hotspot_score
+A,302,LEU,SER,hydrophobic_to_polar,0.4,MEDIUM,2.0
+A,302,LEU,VAL,conservative,0.2,LOW,2.0
+A,292,GLN,ASN,conservative,0.15,LOW,1.5
+A,293,THR,SER,conservative,0.15,LOW,1.5
+B,367,THR,SER,conservative,0.15,LOW,1.5

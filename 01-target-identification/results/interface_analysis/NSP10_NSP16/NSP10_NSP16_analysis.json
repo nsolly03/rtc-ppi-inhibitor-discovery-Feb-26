@@ -1,0 +1,3599 @@
+{
+  "target_id": "NSP10_NSP16",
+  "analysis_date": "2026-02-24T23:00:38.316889",
+  "interface": {
+    "residue_count": 25,
+    "residues": {
+      "A_100": {
+        "residue_name": "V",
+        "chain": "A",
+        "resnum": 100,
+        "neighbors": [],
+        "min_distance": 3.6824318092023454,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_101": {
+        "residue_name": "L",
+        "chain": "A",
+        "resnum": 101,
+        "neighbors": [],
+        "min_distance": 5.869786008205626,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_102": {
+        "residue_name": "R",
+        "chain": "A",
+        "resnum": 102,
+        "neighbors": [],
+        "min_distance": 3.2426631405001105,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "A_103": {
+        "residue_name": "E",
+        "chain": "A",
+        "resnum": 103,
+        "neighbors": [],
+        "min_distance": 3.735573914105948,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "A_104": {
+        "residue_name": "K",
+        "chain": "A",
+        "resnum": 104,
+        "neighbors": [],
+        "min_distance": 3.458852090279061,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "A_105": {
+        "residue_name": "W",
+        "chain": "A",
+        "resnum": 105,
+        "neighbors": [],
+        "min_distance": 4.3020838147094445,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_106": {
+        "residue_name": "I",
+        "chain": "A",
+        "resnum": 106,
+        "neighbors": [],
+        "min_distance": 4.2359131326273225,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_107": {
+        "residue_name": "F",
+        "chain": "A",
+        "resnum": 107,
+        "neighbors": [],
+        "min_distance": 3.507527893952792,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_108": {
+        "residue_name": "L",
+        "chain": "A",
+        "resnum": 108,
+        "neighbors": [],
+        "min_distance": 5.455176295143437,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_109": {
+        "residue_name": "E",
+        "chain": "A",
+        "resnum": 109,
+        "neighbors": [],
+        "min_distance": 3.6826963792007725,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "A_110": {
+        "residue_name": "I",
+        "chain": "A",
+        "resnum": 110,
+        "neighbors": [],
+        "min_distance": 5.565998437683836,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_111": {
+        "residue_name": "D",
+        "chain": "A",
+        "resnum": 111,
+        "neighbors": [],
+        "min_distance": 5.999062690685469,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "A_112": {
+        "residue_name": "K",
+        "chain": "A",
+        "resnum": 112,
+        "neighbors": [],
+        "min_distance": 3.8385723236468,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "A_113": {
+        "residue_name": "L",
+        "chain": "A",
+        "resnum": 113,
+        "neighbors": [],
+        "min_distance": 5.251803572937147,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "A_114": {
+        "residue_name": "W",
+        "chain": "A",
+        "resnum": 114,
+        "neighbors": [],
+        "min_distance": 5.137692156595312,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "B_215": {
+        "residue_name": "L",
+        "chain": "B",
+        "resnum": 215,
+        "neighbors": [],
+        "min_distance": 3.8277555481507304,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "B_216": {
+        "residue_name": "K",
+        "chain": "B",
+        "resnum": 216,
+        "neighbors": [],
+        "min_distance": 4.403927625364621,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "B_217": {
+        "residue_name": "L",
+        "chain": "B",
+        "resnum": 217,
+        "neighbors": [],
+        "min_distance": 4.907778382973637,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "B_218": {
+        "residue_name": "W",
+        "chain": "B",
+        "resnum": 218,
+        "neighbors": [],
+        "min_distance": 5.077329888140643,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "B_219": {
+        "residue_name": "L",
+        "chain": "B",
+        "resnum": 219,
+        "neighbors": [],
+        "min_distance": 5.3149599161012535,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "B_220": {
+        "residue_name": "R",
+        "chain": "B",
+        "resnum": 220,
+        "neighbors": [],
+        "min_distance": 4.968173989111225,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "B_221": {
+        "residue_name": "D",
+        "chain": "B",
+        "resnum": 221,
+        "neighbors": [],
+        "min_distance": 3.9207019272555788,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "B_222": {
+        "residue_name": "W",
+        "chain": "B",
+        "resnum": 222,
+        "neighbors": [],
+        "min_distance": 5.614226644613523,
+        "type": "hydrophobic",
+        "is_hotspot": false,
+        "hotspot_score": 1
+      },
+      "B_223": {
+        "residue_name": "K",
+        "chain": "B",
+        "resnum": 223,
+        "neighbors": [],
+        "min_distance": 5.271666252653572,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      },
+      "B_224": {
+        "residue_name": "D",
+        "chain": "B",
+        "resnum": 224,
+        "neighbors": [],
+        "min_distance": 3.2202932309740815,
+        "type": "charged",
+        "is_hotspot": false,
+        "hotspot_score": 3
+      }
+    }
+  },
+  "hotspots": {
+    "count": 0,
+    "residues": []
+  },
+  "mutation_analysis": {
+    "total_residues": 25,
+    "high_risk_count": 199,
+    "likely_resistance": [
+      {
+        "residue": "A_100",
+        "original": "V",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.97,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_100",
+        "original": "V",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.871,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_100",
+        "original": "V",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.842,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_100",
+        "original": "V",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.812,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_101",
+        "original": "L",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.987,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_101",
+        "original": "L",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.973,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_101",
+        "original": "L",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.948,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_101",
+        "original": "L",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.941,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_101",
+        "original": "L",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.825,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_101",
+        "original": "L",
+        "mutated": "F",
+        "type": "disruptive",
+        "impact_score": 0.82,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_102",
+        "original": "R",
+        "mutated": "E",
+        "type": "disruptive",
+        "impact_score": 0.99,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_102",
+        "original": "R",
+        "mutated": "I",
+        "type": "charged_to_neutral",
+        "impact_score": 0.874,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_102",
+        "original": "R",
+        "mutated": "S",
+        "type": "charged_to_neutral",
+        "impact_score": 0.841,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_102",
+        "original": "R",
+        "mutated": "D",
+        "type": "disruptive",
+        "impact_score": 0.822,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_103",
+        "original": "E",
+        "mutated": "H",
+        "type": "disruptive",
+        "impact_score": 0.859,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_103",
+        "original": "E",
+        "mutated": "C",
+        "type": "charged_to_neutral",
+        "impact_score": 0.854,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_103",
+        "original": "E",
+        "mutated": "G",
+        "type": "charged_to_neutral",
+        "impact_score": 0.846,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_103",
+        "original": "E",
+        "mutated": "K",
+        "type": "disruptive",
+        "impact_score": 0.833,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_103",
+        "original": "E",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.821,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_103",
+        "original": "E",
+        "mutated": "L",
+        "type": "charged_to_neutral",
+        "impact_score": 0.804,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "Q",
+        "type": "charged_to_neutral",
+        "impact_score": 0.898,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "F",
+        "type": "charged_to_neutral",
+        "impact_score": 0.89,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "I",
+        "type": "charged_to_neutral",
+        "impact_score": 0.887,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "S",
+        "type": "charged_to_neutral",
+        "impact_score": 0.882,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "L",
+        "type": "charged_to_neutral",
+        "impact_score": 0.88,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "D",
+        "type": "disruptive",
+        "impact_score": 0.838,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.829,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_104",
+        "original": "K",
+        "mutated": "E",
+        "type": "disruptive",
+        "impact_score": 0.824,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_105",
+        "original": "W",
+        "mutated": "L",
+        "type": "disruptive",
+        "impact_score": 0.896,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_105",
+        "original": "W",
+        "mutated": "M",
+        "type": "disruptive",
+        "impact_score": 0.873,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_105",
+        "original": "W",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.86,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_105",
+        "original": "W",
+        "mutated": "I",
+        "type": "disruptive",
+        "impact_score": 0.836,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_105",
+        "original": "W",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.815,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_106",
+        "original": "I",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.967,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_106",
+        "original": "I",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.912,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_106",
+        "original": "I",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.851,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_106",
+        "original": "I",
+        "mutated": "F",
+        "type": "disruptive",
+        "impact_score": 0.815,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "V",
+        "type": "disruptive",
+        "impact_score": 0.989,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.976,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "M",
+        "type": "disruptive",
+        "impact_score": 0.945,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.895,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.859,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "L",
+        "type": "disruptive",
+        "impact_score": 0.855,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_107",
+        "original": "F",
+        "mutated": "I",
+        "type": "disruptive",
+        "impact_score": 0.833,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_108",
+        "original": "L",
+        "mutated": "F",
+        "type": "disruptive",
+        "impact_score": 0.975,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_108",
+        "original": "L",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.908,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_108",
+        "original": "L",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.87,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_108",
+        "original": "L",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.806,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "K",
+        "type": "disruptive",
+        "impact_score": 0.937,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "C",
+        "type": "charged_to_neutral",
+        "impact_score": 0.893,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "H",
+        "type": "disruptive",
+        "impact_score": 0.87,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "W",
+        "type": "charged_to_neutral",
+        "impact_score": 0.868,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "P",
+        "type": "charged_to_neutral",
+        "impact_score": 0.857,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "Y",
+        "type": "charged_to_neutral",
+        "impact_score": 0.843,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_109",
+        "original": "E",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.832,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_110",
+        "original": "I",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.941,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_110",
+        "original": "I",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.921,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_110",
+        "original": "I",
+        "mutated": "F",
+        "type": "disruptive",
+        "impact_score": 0.908,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_110",
+        "original": "I",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.88,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_110",
+        "original": "I",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.846,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "K",
+        "type": "disruptive",
+        "impact_score": 0.957,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "R",
+        "type": "disruptive",
+        "impact_score": 0.933,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "H",
+        "type": "disruptive",
+        "impact_score": 0.877,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "F",
+        "type": "charged_to_neutral",
+        "impact_score": 0.855,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "A",
+        "type": "charged_to_neutral",
+        "impact_score": 0.839,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "C",
+        "type": "charged_to_neutral",
+        "impact_score": 0.834,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "Y",
+        "type": "charged_to_neutral",
+        "impact_score": 0.83,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_111",
+        "original": "D",
+        "mutated": "G",
+        "type": "charged_to_neutral",
+        "impact_score": 0.812,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "E",
+        "type": "disruptive",
+        "impact_score": 0.982,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "W",
+        "type": "charged_to_neutral",
+        "impact_score": 0.879,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.866,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "Q",
+        "type": "charged_to_neutral",
+        "impact_score": 0.82,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "C",
+        "type": "charged_to_neutral",
+        "impact_score": 0.819,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "L",
+        "type": "charged_to_neutral",
+        "impact_score": 0.816,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_112",
+        "original": "K",
+        "mutated": "F",
+        "type": "charged_to_neutral",
+        "impact_score": 0.807,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_113",
+        "original": "L",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.991,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_113",
+        "original": "L",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.925,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_113",
+        "original": "L",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.907,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_113",
+        "original": "L",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.889,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_113",
+        "original": "L",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.887,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_114",
+        "original": "W",
+        "mutated": "I",
+        "type": "disruptive",
+        "impact_score": 0.981,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_114",
+        "original": "W",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.894,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_114",
+        "original": "W",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.891,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "A_114",
+        "original": "W",
+        "mutated": "V",
+        "type": "disruptive",
+        "impact_score": 0.874,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_215",
+        "original": "L",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.954,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_215",
+        "original": "L",
+        "mutated": "F",
+        "type": "disruptive",
+        "impact_score": 0.941,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_215",
+        "original": "L",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.906,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_215",
+        "original": "L",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.874,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_215",
+        "original": "L",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.832,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_216",
+        "original": "K",
+        "mutated": "S",
+        "type": "charged_to_neutral",
+        "impact_score": 0.887,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_216",
+        "original": "K",
+        "mutated": "A",
+        "type": "charged_to_neutral",
+        "impact_score": 0.877,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_216",
+        "original": "K",
+        "mutated": "G",
+        "type": "charged_to_neutral",
+        "impact_score": 0.872,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_216",
+        "original": "K",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.863,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_216",
+        "original": "K",
+        "mutated": "F",
+        "type": "charged_to_neutral",
+        "impact_score": 0.835,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_217",
+        "original": "L",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.899,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_217",
+        "original": "L",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.865,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_217",
+        "original": "L",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.838,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_217",
+        "original": "L",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.834,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_217",
+        "original": "L",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.823,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_218",
+        "original": "W",
+        "mutated": "L",
+        "type": "disruptive",
+        "impact_score": 0.996,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_218",
+        "original": "W",
+        "mutated": "V",
+        "type": "disruptive",
+        "impact_score": 0.911,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_218",
+        "original": "W",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.91,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_218",
+        "original": "W",
+        "mutated": "M",
+        "type": "disruptive",
+        "impact_score": 0.896,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_218",
+        "original": "W",
+        "mutated": "I",
+        "type": "disruptive",
+        "impact_score": 0.875,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_218",
+        "original": "W",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.818,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_219",
+        "original": "L",
+        "mutated": "W",
+        "type": "disruptive",
+        "impact_score": 0.937,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_219",
+        "original": "L",
+        "mutated": "Y",
+        "type": "disruptive",
+        "impact_score": 0.907,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_219",
+        "original": "L",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.827,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "Y",
+        "type": "charged_to_neutral",
+        "impact_score": 0.894,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "I",
+        "type": "charged_to_neutral",
+        "impact_score": 0.88,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "V",
+        "type": "charged_to_neutral",
+        "impact_score": 0.876,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "A",
+        "type": "charged_to_neutral",
+        "impact_score": 0.838,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "D",
+        "type": "disruptive",
+        "impact_score": 0.835,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "W",
+        "type": "charged_to_neutral",
+        "impact_score": 0.83,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_220",
+        "original": "R",
+        "mutated": "T",
+        "type": "charged_to_neutral",
+        "impact_score": 0.801,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_221",
+        "original": "D",
+        "mutated": "K",
+        "type": "disruptive",
+        "impact_score": 0.908,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_221",
+        "original": "D",
+        "mutated": "F",
+        "type": "charged_to_neutral",
+        "impact_score": 0.89,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_221",
+        "original": "D",
+        "mutated": "H",
+        "type": "disruptive",
+        "impact_score": 0.857,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_221",
+        "original": "D",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.821,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_221",
+        "original": "D",
+        "mutated": "P",
+        "type": "charged_to_neutral",
+        "impact_score": 0.818,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_222",
+        "original": "W",
+        "mutated": "G",
+        "type": "disruptive",
+        "impact_score": 0.967,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_222",
+        "original": "W",
+        "mutated": "I",
+        "type": "disruptive",
+        "impact_score": 0.943,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_222",
+        "original": "W",
+        "mutated": "M",
+        "type": "disruptive",
+        "impact_score": 0.886,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_222",
+        "original": "W",
+        "mutated": "A",
+        "type": "disruptive",
+        "impact_score": 0.874,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_222",
+        "original": "W",
+        "mutated": "P",
+        "type": "disruptive",
+        "impact_score": 0.854,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_222",
+        "original": "W",
+        "mutated": "V",
+        "type": "disruptive",
+        "impact_score": 0.83,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_223",
+        "original": "K",
+        "mutated": "M",
+        "type": "charged_to_neutral",
+        "impact_score": 0.899,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_223",
+        "original": "K",
+        "mutated": "V",
+        "type": "charged_to_neutral",
+        "impact_score": 0.875,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_223",
+        "original": "K",
+        "mutated": "I",
+        "type": "charged_to_neutral",
+        "impact_score": 0.871,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_223",
+        "original": "K",
+        "mutated": "D",
+        "type": "disruptive",
+        "impact_score": 0.853,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_223",
+        "original": "K",
+        "mutated": "G",
+        "type": "charged_to_neutral",
+        "impact_score": 0.825,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_224",
+        "original": "D",
+        "mutated": "K",
+        "type": "disruptive",
+        "impact_score": 0.926,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_224",
+        "original": "D",
+        "mutated": "H",
+        "type": "disruptive",
+        "impact_score": 0.906,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_224",
+        "original": "D",
+        "mutated": "F",
+        "type": "charged_to_neutral",
+        "impact_score": 0.884,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_224",
+        "original": "D",
+        "mutated": "R",
+        "type": "disruptive",
+        "impact_score": 0.877,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_224",
+        "original": "D",
+        "mutated": "W",
+        "type": "charged_to_neutral",
+        "impact_score": 0.86,
+        "risk_level": "high",
+        "likely_resistance": true
+      },
+      {
+        "residue": "B_224",
+        "original": "D",
+        "mutated": "A",
+        "type": "charged_to_neutral",
+        "impact_score": 0.831,
+        "risk_level": "high",
+        "likely_resistance": true
+      }
+    ],
+    "by_residue": {
+      "A_100": [
+        {
+          "original": "V",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.97,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "V",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.871,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "V",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.842,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "V",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.812,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "V",
+          "mutated": "E",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.746,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "V",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.743,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "V",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.74,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "V",
+          "mutated": "K",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.731,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "V",
+          "mutated": "H",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.674,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "V",
+          "mutated": "Q",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.647,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_101": [
+        {
+          "original": "L",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.987,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.973,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.948,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.941,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.825,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.82,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "H",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.739,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "N",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.659,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "K",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.656,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "D",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.603,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_102": [
+        {
+          "original": "R",
+          "mutated": "E",
+          "type": "disruptive",
+          "impact_score": 0.99,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "I",
+          "type": "charged_to_neutral",
+          "impact_score": 0.874,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "S",
+          "type": "charged_to_neutral",
+          "impact_score": 0.841,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "D",
+          "type": "disruptive",
+          "impact_score": 0.822,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.798,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.774,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.707,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.703,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "Y",
+          "type": "charged_to_neutral",
+          "impact_score": 0.695,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.692,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "A_103": [
+        {
+          "original": "E",
+          "mutated": "H",
+          "type": "disruptive",
+          "impact_score": 0.859,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.854,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "G",
+          "type": "charged_to_neutral",
+          "impact_score": 0.846,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "K",
+          "type": "disruptive",
+          "impact_score": 0.833,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.821,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.804,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.798,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "E",
+          "mutated": "T",
+          "type": "charged_to_neutral",
+          "impact_score": 0.789,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "E",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.766,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "E",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.756,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "A_104": [
+        {
+          "original": "K",
+          "mutated": "Q",
+          "type": "charged_to_neutral",
+          "impact_score": 0.898,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.89,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "I",
+          "type": "charged_to_neutral",
+          "impact_score": 0.887,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "S",
+          "type": "charged_to_neutral",
+          "impact_score": 0.882,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.88,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "D",
+          "type": "disruptive",
+          "impact_score": 0.838,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.829,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "E",
+          "type": "disruptive",
+          "impact_score": 0.824,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.794,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "Y",
+          "type": "charged_to_neutral",
+          "impact_score": 0.792,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "A_105": [
+        {
+          "original": "W",
+          "mutated": "L",
+          "type": "disruptive",
+          "impact_score": 0.896,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "M",
+          "type": "disruptive",
+          "impact_score": 0.873,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.86,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "I",
+          "type": "disruptive",
+          "impact_score": 0.836,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.815,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "V",
+          "type": "disruptive",
+          "impact_score": 0.79,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.749,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.746,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "E",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.705,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_106": [
+        {
+          "original": "I",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.967,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.912,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.851,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.815,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.795,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.772,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "E",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.721,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "C",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.713,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "R",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.674,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.628,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_107": [
+        {
+          "original": "F",
+          "mutated": "V",
+          "type": "disruptive",
+          "impact_score": 0.989,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.976,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "M",
+          "type": "disruptive",
+          "impact_score": 0.945,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.895,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.859,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "L",
+          "type": "disruptive",
+          "impact_score": 0.855,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "I",
+          "type": "disruptive",
+          "impact_score": 0.833,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "F",
+          "mutated": "N",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.785,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "F",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.773,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "F",
+          "mutated": "H",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.76,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_108": [
+        {
+          "original": "L",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.975,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.908,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.87,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.806,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.796,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.755,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "R",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.751,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.732,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "E",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.691,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "H",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.685,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_109": [
+        {
+          "original": "E",
+          "mutated": "K",
+          "type": "disruptive",
+          "impact_score": 0.937,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.893,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "H",
+          "type": "disruptive",
+          "impact_score": 0.87,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.868,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "P",
+          "type": "charged_to_neutral",
+          "impact_score": 0.857,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "Y",
+          "type": "charged_to_neutral",
+          "impact_score": 0.843,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.832,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "E",
+          "mutated": "R",
+          "type": "disruptive",
+          "impact_score": 0.779,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "E",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.733,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "E",
+          "mutated": "S",
+          "type": "charged_to_neutral",
+          "impact_score": 0.72,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "A_110": [
+        {
+          "original": "I",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.941,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.921,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.908,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.88,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.846,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "I",
+          "mutated": "D",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.792,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "Q",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.781,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "K",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.737,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.732,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "I",
+          "mutated": "N",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.717,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_111": [
+        {
+          "original": "D",
+          "mutated": "K",
+          "type": "disruptive",
+          "impact_score": 0.957,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "R",
+          "type": "disruptive",
+          "impact_score": 0.933,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "H",
+          "type": "disruptive",
+          "impact_score": 0.877,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.855,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.839,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.834,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "Y",
+          "type": "charged_to_neutral",
+          "impact_score": 0.83,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "G",
+          "type": "charged_to_neutral",
+          "impact_score": 0.812,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.662,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.653,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "A_112": [
+        {
+          "original": "K",
+          "mutated": "E",
+          "type": "disruptive",
+          "impact_score": 0.982,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.879,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.866,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "Q",
+          "type": "charged_to_neutral",
+          "impact_score": 0.82,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.819,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.816,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.807,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.779,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.757,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "D",
+          "type": "disruptive",
+          "impact_score": 0.736,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "A_113": [
+        {
+          "original": "L",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.991,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.925,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.907,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.889,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.887,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "K",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.787,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.759,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "N",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.72,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "C",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.707,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "R",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.682,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "A_114": [
+        {
+          "original": "W",
+          "mutated": "I",
+          "type": "disruptive",
+          "impact_score": 0.981,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.894,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.891,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "V",
+          "type": "disruptive",
+          "impact_score": 0.874,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "R",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.795,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.793,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "L",
+          "type": "disruptive",
+          "impact_score": 0.77,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "E",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.768,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.756,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "M",
+          "type": "disruptive",
+          "impact_score": 0.754,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "B_215": [
+        {
+          "original": "L",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.954,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.941,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.906,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.874,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.832,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.786,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "Q",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.724,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "H",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.662,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.649,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "T",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.646,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "B_216": [
+        {
+          "original": "K",
+          "mutated": "S",
+          "type": "charged_to_neutral",
+          "impact_score": 0.887,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.877,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "G",
+          "type": "charged_to_neutral",
+          "impact_score": 0.872,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.863,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.835,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "D",
+          "type": "disruptive",
+          "impact_score": 0.799,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.77,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "Q",
+          "type": "charged_to_neutral",
+          "impact_score": 0.765,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "E",
+          "type": "disruptive",
+          "impact_score": 0.715,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.659,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "B_217": [
+        {
+          "original": "L",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.899,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.865,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.838,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.834,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.823,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.739,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "N",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.672,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "C",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.617,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "K",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.604,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "B_218": [
+        {
+          "original": "W",
+          "mutated": "L",
+          "type": "disruptive",
+          "impact_score": 0.996,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "V",
+          "type": "disruptive",
+          "impact_score": 0.911,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.91,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "M",
+          "type": "disruptive",
+          "impact_score": 0.896,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "I",
+          "type": "disruptive",
+          "impact_score": 0.875,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.818,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.797,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.79,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "E",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.763,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "Q",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.721,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "B_219": [
+        {
+          "original": "L",
+          "mutated": "W",
+          "type": "disruptive",
+          "impact_score": 0.937,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "Y",
+          "type": "disruptive",
+          "impact_score": 0.907,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.827,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "L",
+          "mutated": "F",
+          "type": "disruptive",
+          "impact_score": 0.796,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.79,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.789,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "C",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.746,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.712,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "R",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.661,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "L",
+          "mutated": "Q",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.649,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "B_220": [
+        {
+          "original": "R",
+          "mutated": "Y",
+          "type": "charged_to_neutral",
+          "impact_score": 0.894,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "I",
+          "type": "charged_to_neutral",
+          "impact_score": 0.88,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.876,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.838,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "D",
+          "type": "disruptive",
+          "impact_score": 0.835,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.83,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "T",
+          "type": "charged_to_neutral",
+          "impact_score": 0.801,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "R",
+          "mutated": "P",
+          "type": "charged_to_neutral",
+          "impact_score": 0.782,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "E",
+          "type": "disruptive",
+          "impact_score": 0.768,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "R",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.757,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "B_221": [
+        {
+          "original": "D",
+          "mutated": "K",
+          "type": "disruptive",
+          "impact_score": 0.908,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.89,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "H",
+          "type": "disruptive",
+          "impact_score": 0.857,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.821,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "P",
+          "type": "charged_to_neutral",
+          "impact_score": 0.818,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.792,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "S",
+          "type": "charged_to_neutral",
+          "impact_score": 0.731,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "R",
+          "type": "disruptive",
+          "impact_score": 0.713,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.68,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.601,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "B_222": [
+        {
+          "original": "W",
+          "mutated": "G",
+          "type": "disruptive",
+          "impact_score": 0.967,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "I",
+          "type": "disruptive",
+          "impact_score": 0.943,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "M",
+          "type": "disruptive",
+          "impact_score": 0.886,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "A",
+          "type": "disruptive",
+          "impact_score": 0.874,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "P",
+          "type": "disruptive",
+          "impact_score": 0.854,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "V",
+          "type": "disruptive",
+          "impact_score": 0.83,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "W",
+          "mutated": "S",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.795,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "L",
+          "type": "disruptive",
+          "impact_score": 0.79,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "N",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.762,
+          "risk_level": "medium",
+          "likely_resistance": false
+        },
+        {
+          "original": "W",
+          "mutated": "C",
+          "type": "hydrophobic_to_polar",
+          "impact_score": 0.72,
+          "risk_level": "medium",
+          "likely_resistance": false
+        }
+      ],
+      "B_223": [
+        {
+          "original": "K",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.899,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "V",
+          "type": "charged_to_neutral",
+          "impact_score": 0.875,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "I",
+          "type": "charged_to_neutral",
+          "impact_score": 0.871,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "D",
+          "type": "disruptive",
+          "impact_score": 0.853,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "G",
+          "type": "charged_to_neutral",
+          "impact_score": 0.825,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "K",
+          "mutated": "T",
+          "type": "charged_to_neutral",
+          "impact_score": 0.758,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.731,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "E",
+          "type": "disruptive",
+          "impact_score": 0.727,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.721,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "K",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.714,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ],
+      "B_224": [
+        {
+          "original": "D",
+          "mutated": "K",
+          "type": "disruptive",
+          "impact_score": 0.926,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "H",
+          "type": "disruptive",
+          "impact_score": 0.906,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "F",
+          "type": "charged_to_neutral",
+          "impact_score": 0.884,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "R",
+          "type": "disruptive",
+          "impact_score": 0.877,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "W",
+          "type": "charged_to_neutral",
+          "impact_score": 0.86,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "A",
+          "type": "charged_to_neutral",
+          "impact_score": 0.831,
+          "risk_level": "high",
+          "likely_resistance": true
+        },
+        {
+          "original": "D",
+          "mutated": "M",
+          "type": "charged_to_neutral",
+          "impact_score": 0.789,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "I",
+          "type": "charged_to_neutral",
+          "impact_score": 0.748,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "L",
+          "type": "charged_to_neutral",
+          "impact_score": 0.741,
+          "risk_level": "high",
+          "likely_resistance": false
+        },
+        {
+          "original": "D",
+          "mutated": "C",
+          "type": "charged_to_neutral",
+          "impact_score": 0.715,
+          "risk_level": "high",
+          "likely_resistance": false
+        }
+      ]
+    }
+  },
+  "druggability": {
+    "score": 7,
+    "max_score": 10,
+    "percentage": 70.0,
+    "priority": "HIGH",
+    "reasons": [
+      "Optimal interface size (25 residues)",
+      "Few hotspots (0)",
+      "Charged residues (electrostatic potential)",
+      "Hydrophobic pocket"
+    ]
+  },
+  "inhibitor_strategy": {
+    "target_id": "NSP10_NSP16",
+    "strategy_type": "Salt Bridge Disruptor + Hydrophobic Anchor",
+    "rationale": [
+      "High charged residue content (>20%)",
+      "Large hydrophobic component suggests deep pocket"
+    ],
+    "recommended_approaches": [
+      "Design charged mimics to compete with salt bridges",
+      "Use zwitterionic compounds",
+      "Consider metal ion coordination",
+      "Design hydrophobic anchor groups",
+      "Optimize lipophilicity for membrane permeability",
+      "Use aromatic rings for \u03c0-stacking interactions"
+    ],
+    "key_residues": [],
+    "avoided_mutations": [
+      {
+        "residue": "A_100",
+        "mutation": "V->G",
+        "risk": 0.97,
+        "rationale": "High impact disruptive mutation"
+      },
+      {
+        "residue": "A_100",
+        "mutation": "V->W",
+        "risk": 0.871,
+        "rationale": "High impact disruptive mutation"
+      },
+      {
+        "residue": "A_100",
+        "mutation": "V->Y",
+        "risk": 0.842,
+        "rationale": "High impact disruptive mutation"
+      },
+      {
+        "residue": "A_100",
+        "mutation": "V->A",
+        "risk": 0.812,
+        "rationale": "High impact disruptive mutation"
+      },
+      {
+        "residue": "A_101",
+        "mutation": "L->G",
+        "risk": 0.987,
+        "rationale": "High impact disruptive mutation"
+      }
+    ]
+  }
+}

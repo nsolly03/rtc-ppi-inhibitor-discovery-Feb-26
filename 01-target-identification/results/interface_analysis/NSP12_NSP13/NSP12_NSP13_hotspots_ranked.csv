@@ -1,0 +1,4 @@
+residue_id,chain,resnum,resname,plddt,num_contacts,contact_types,hotspot_score,priority
+GLYB251,B,251,GLY,79.59,2,"['polar', 'polar']",0.35418000000000005,1
+THRA293,A,293,THR,87.84,1,['polar'],0.32318,2
+GLNA292,A,292,GLN,85.62,1,['polar'],0.31874,3

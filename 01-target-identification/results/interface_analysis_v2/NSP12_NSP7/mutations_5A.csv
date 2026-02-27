@@ -1,0 +1,8 @@
+chain,resseq,wild_type,mutant,mutation_type,impact_score,resistance_risk,hotspot_score
+B,430,LYS,ALA,disruptive,0.9,HIGH,3.0
+B,431,GLU,ALA,disruptive,0.9,HIGH,3.0
+B,430,LYS,GLN,charged_to_neutral,0.8,HIGH,3.0
+B,431,GLU,ASN,charged_to_neutral,0.8,HIGH,3.0
+B,430,LYS,ARG,conservative,0.3,LOW,3.0
+B,431,GLU,ASP,conservative,0.3,LOW,3.0
+A,1,SER,THR,conservative,0.15,LOW,1.5

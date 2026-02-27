@@ -1,0 +1,39 @@
+residue_id,chain,resnum,resname,plddt,num_contacts,contact_types,hotspot_score,priority
+VALA11,A,11,VAL,95.81,4,"['hydrophobic', 'polar', 'polar', 'hydrophobic']",0.5066200000000001,1
+PHEB442,B,442,PHE,96.46,3,"['aromatic', 'polar', 'hydrophobic']",0.48541999999999996,2
+SERA15,A,15,SER,94.19,4,"['polar', 'polar', 'polar', 'polar']",0.47838,3
+ASPB445,B,445,ASP,94.06,4,"['polar', 'polar', 'polar', 'polar']",0.4781200000000001,4
+LEUA40,A,40,LEU,96.09,3,"['polar', 'hydrophobic', 'hydrophobic']",0.4596800000000001,5
+PROB412,B,412,PRO,94.67,3,"['hydrophobic', 'hydrophobic', 'polar']",0.45684,6
+PHEB415,B,415,PHE,93.76,3,"['polar', 'hydrophobic', 'hydrophobic']",0.4550200000000001,7
+VALA33,A,33,VAL,96.13,3,"['hydrophobic', 'polar', 'polar']",0.44726,8
+ALAB443,B,443,ALA,96.09,3,"['hydrophobic', 'polar', 'polar']",0.44718,9
+ASNA37,A,37,ASN,96.3,3,"['polar', 'polar', 'polar']",0.43510000000000004,10
+LEUA41,A,41,LEU,95.24,3,"['polar', 'polar', 'polar']",0.43298000000000003,11
+ALAA30,A,30,ALA,95.02,3,"['polar', 'polar', 'polar']",0.43254000000000004,12
+SERA4,A,4,SER,94.65,3,"['polar', 'polar', 'polar']",0.4318000000000001,13
+ASNB414,B,414,ASN,93.72,3,"['polar', 'polar', 'polar']",0.42994,14
+HISA36,A,36,HIS,96.66,2,"['aromatic', 'polar']",0.4258200000000001,15
+GLUB431,B,431,GLU,91.01,2,"['polar', 'salt_bridge']",0.41452,16
+SERA1,A,1,SER,82.99,3,"['polar', 'polar', 'polar']",0.40848000000000007,17
+VALA12,A,12,VAL,95.02,2,"['polar', 'hydrophobic']",0.39754,18
+LYSB438,B,438,LYS,95.75,2,"['polar', 'polar']",0.38650000000000007,19
+GLNB444,B,444,GLN,95.68,2,"['polar', 'polar']",0.38636000000000004,20
+LYSB411,B,411,LYS,94.51,2,"['polar', 'polar']",0.38402000000000003,21
+PHEB429,B,429,PHE,94.01,2,"['polar', 'polar']",0.38302,22
+ASNB552,B,552,ASN,93.53,2,"['polar', 'polar']",0.38206000000000007,23
+GLYB413,B,413,GLY,93.47,2,"['polar', 'polar']",0.38194000000000006,24
+GLYB446,B,446,GLY,92.3,2,"['polar', 'polar']",0.37960000000000005,25
+SERA26,A,26,SER,91.45,2,"['polar', 'polar']",0.3779,26
+LYSA2,A,2,LYS,89.06,1,['salt_bridge'],0.36312,27
+PHEB440,B,440,PHE,96.93,1,['hydrophobic'],0.35386000000000006,28
+LEUA14,A,14,LEU,95.46,1,['hydrophobic'],0.35092,29
+CYSA8,A,8,CYS,96.04,1,['polar'],0.33958000000000005,30
+TRPA29,A,29,TRP,95.58,1,['polar'],0.33866,31
+LEUB437,B,437,LEU,94.85,1,['polar'],0.3372,32
+LYSB551,B,551,LYS,94.61,1,['polar'],0.33672,33
+GLUB436,B,436,GLU,93.76,1,['polar'],0.33502000000000004,34
+THRB409,B,409,THR,93.27,1,['polar'],0.33404,35
+GLNA18,A,18,GLN,92.75,1,['polar'],0.333,36
+LYSB430,B,430,LYS,92.57,1,['polar'],0.33264000000000005,37
+GLUA23,A,23,GLU,90.65,1,['polar'],0.32880000000000004,38

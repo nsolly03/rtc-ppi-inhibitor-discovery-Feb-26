@@ -1,0 +1,4 @@
+chain,resseq,resname,property,hotspot_score,plddt
+A,38,TYR,AROMATIC,2.5,91.78
+A,37,ILE,HYDROPHOBIC,2.0,92.95
+B,2,ASN,POLAR,1.5,81.96

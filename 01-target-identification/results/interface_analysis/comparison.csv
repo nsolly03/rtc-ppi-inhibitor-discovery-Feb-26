@@ -1,0 +1,6 @@
+Target,Interface_Residues,Hotspots,Druggability_Score,Priority
+NSP12_NSP8,25,0,7,HIGH
+NSP12_NSP7,25,0,7,HIGH
+NSP14_NSP10,25,0,7,HIGH
+NSP16_NSP10,25,0,8,HIGH
+NSP10_NSP16,25,0,7,HIGH

@@ -1,0 +1,4 @@
+chain,resseq,resname,property,hotspot_score,plddt
+A,292,GLN,POLAR,1.5,85.62
+A,293,THR,POLAR,1.5,87.84
+B,251,GLY,OTHER,1.0,79.59
